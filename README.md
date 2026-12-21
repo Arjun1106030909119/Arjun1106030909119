@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Arjun1106030909119
 - 👀 I’m interested in web developer
-- 🌱 I’m currently learning MCA
+- 🌱 I’m recently graduate MCA
 - 💞️ I’m looking to collaborate on projects
 - 📫 How to reach me to my gmail pallatharjun119@gmail.com
 - 😄 Pronouns: He
