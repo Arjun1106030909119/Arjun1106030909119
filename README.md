@@ -1,29 +1,28 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Arjun1106030909119/Arjun1106030909119/HEAD/assets/sponsors/singularity-hero.svg" alt="Arjun.V. Cinematic title card: a black hole whose accretion disk is drawn from 57 contributions, one particle per day." width="100%"></p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arjun1106030909119"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=arjun1106030909119&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153802955%3Fu%3D87a52ce4fb791b0c3da6ed0e2f338b2e8e498da1%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=arjun1106030909119&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153802955%3Fu%3D87a52ce4fb791b0c3da6ed0e2f338b2e8e498da1%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Arjun.V's projects" />
+</picture></a>
 
-<p align="center"><b>Arjun.V</b> · I am very interested in web development and game development. I studied online course for web development and game development (Unity) in strong foundation.</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=arjun1106030909119&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=arjun1106030909119&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<p align="center"><a href="https://arjun1106030909119.github.io/my_portfolio_web/"><img src="https://raw.githubusercontent.com/Arjun1106030909119/Arjun1106030909119/HEAD/assets/links/website.svg" alt="arjun1106030909119.github.io" height="28"></a> <a href="mailto:pallatharjun119@gmail.com"><img src="https://raw.githubusercontent.com/Arjun1106030909119/Arjun1106030909119/HEAD/assets/links/email.svg" alt="pallatharjun119@gmail.com" height="28"></a> <a href="http://www.linkedin.com/in/arjun-v-605b1a254"><img src="https://raw.githubusercontent.com/Arjun1106030909119/Arjun1106030909119/HEAD/assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<a href="https://github.com/arjun1106030909119">GitHub</a>
 
-> **Mission brief.** Hey! I'm Arjun V., a Developer and 3D Artist passionate about combining technology and creativity to build meaningful digital experiences. I enjoy developing web applications, exploring AI, creating 3D assets, and bringing ideas to life through game development. Always learning, building, and experimenting! 🚀
->
-> **Current objective.** Currently building my 3D art portfolio, exploring advanced Blender workflows, creating game-ready assets, and developing AI-powered applications. 🚀
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=arjun1106030909119&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=arjun1106030909119&mode=dark&v=2026-11-11" width="100%" alt="About Arjun.V: I am very interested in web development and game development. I studied online course for web development and game development (Unity) in strong foundation" />
+</picture>
 
-#### Telemetry for mission backers
+### Up close
 
-<p align="center"><img src="https://raw.githubusercontent.com/Arjun1106030909119/Arjun1106030909119/HEAD/assets/sponsors/singularity-panel.svg" alt="Mission telemetry for Horizon III: 3 years on GitHub, 57 contributions in the last 12 months, longest streak 3 days." width="100%"></p>
+<a href="https://github.com/Arjun1106030909119/iot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=0&r=iot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=0&r=iot&mode=dark&v=2026-11-11" width="49%" alt="iot: " /></picture></a> <a href="https://github.com/Arjun1106030909119/UnitySlot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=1&r=UnitySlot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=1&r=UnitySlot&mode=dark&v=2026-11-11" width="49%" alt="UnitySlot: A browser-playable 2D casino-style 3-reel slot machine game built with Unity 6 (6000.4.8f1) and C#, featuring smooth coroutine-driven vertical reel animations, weighted offline RNG, virtual currency betting, procedural WebGL-safe audio, and a responsive UI layout." /></picture></a>
+<a href="https://github.com/Arjun1106030909119/my_portfolio_web"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=2&r=my_portfolio_web&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=2&r=my_portfolio_web&mode=dark&v=2026-11-11" width="49%" alt="my_portfolio_web: " /></picture></a> <a href="https://github.com/Arjun1106030909119/myportfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=3&r=myportfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arjun1106030909119&i=3&r=myportfolio&mode=dark&v=2026-11-11" width="49%" alt="myportfolio: official portfolios website" /></picture></a>
 
-#### Missions you keep in flight
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=arjun1106030909119&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=arjun1106030909119&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-- `MSN-01` **[Probugs_AI](https://github.com/Arjun1106030909119/Probugs_AI)** · ProBugs AI is an AI-powered IT ticket management system built using the MERN stack.  
-  <sub>JavaScript</sub>
-- `MSN-02` **[InsightData](https://github.com/Arjun1106030909119/InsightData)**  
-  <sub>Java</sub>
-- `MSN-03` **[InboxBuddy](https://github.com/Arjun1106030909119/InboxBuddy)** · an email AI assistant extension  
-  <sub>Java</sub>
-- `MSN-04` **[Lead-CRM](https://github.com/Arjun1106030909119/Lead-CRM)** · a simple lead management CRM platform  
-  <sub>JavaScript</sub>
-
-<p align="center"><b>No mission reaches the horizon alone. Every sponsor extends the flight.</b></p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/Arjun1106030909119/Arjun1106030909119/HEAD/assets/sponsors/singularity-end.svg" alt="End of transmission. Thank you for fuelling the mission." width="100%"></p>
-
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arjun1106030909119">GitSkins</a></sub>
